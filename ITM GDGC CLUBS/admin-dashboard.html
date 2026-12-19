@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | GDGC ITM</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f6f8;
+            color: #202124;
+        }
+
+        .dashboard-header {
+            background: #202124;
+            color: white;
+            padding: 22px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+            background: white;
+            border-radius: 50%;
+            padding: 4px;
+        }
+
+        .brand h1 {
+            font-size: 21px;
+        }
+
+        .brand p {
+            color: #ccc;
+            font-size: 12px;
+            margin-top: 4px;
+        }
+
+        .logout-btn {
+            padding: 11px 20px;
+            background: #ea4335;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .dashboard-container {
+            max-width: 1150px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .welcome-section {
+            margin-bottom: 30px;
+        }
+
+        .welcome-section h2 {
+            font-size: 29px;
+            margin-bottom: 8px;
+        }
+
+        .welcome-section p {
+            color: #666;
+        }
+
+        .admin-badge {
+            display: inline-block;
+            margin-top: 14px;
+            background: #e6f4ea;
+            color: #188038;
+            padding: 7px 13px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .dashboard-card {
+            background: white;
+            padding: 27px;
+            border: 1.5px solid #ddd;
+            border-radius: 13px;
+            box-shadow: 4px 4px 0 #202124;
+        }
+
+        .dashboard-card h3 {
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .dashboard-card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .card-icon {
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .dashboard-footer {
+            text-align: center;
+            color: #777;
+            font-size: 13px;
+            padding: 35px 15px;
+        }
+
+        @media (max-width: 650px) {
+            .dashboard-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .welcome-section h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+
+        <div class="brand">
+            <img src="images/gdgc-logo.png" alt="GDGC Logo">
+
+            <div>
+                <h1>GDGC ITM</h1>
+                <p>Website Administration</p>
+            </div>
+        </div>
+
+        <button class="logout-btn" id="logout-button">
+            Logout
+        </button>
+
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h2>Welcome, Super Admin!</h2>
+
+            <p>
+                Manage your GDGC ITM website from one place.
+            </p>
+
+            <span class="admin-badge">
+                ● SUPER ADMIN ACCESS
+            </span>
+        </section>
+
+        <section class="dashboard-grid">
+
+           <a href="admin-events.html" class="dashboard-card">
+    <div class="card-icon">📅</div>
+    <h3>Manage Events</h3>
+    <p>
+        Add upcoming events, edit event details
+        and manage completed events.
+    </p>
+    <span class="card-link">Manage Events →</span>
+</a>
+
+          
+<a href="admin-gallery.html" class="dashboard-card">
+    <div class="card-icon">🖼️</div>
+    <h3>Manage Gallery</h3>
+    <p>
+        Upload event photographs and manage
+        your GDGC gallery.
+    </p>
+    <span class="card-link">Manage Gallery →</span>
+</a>
+
+            <div class="dashboard-card">
+                <div class="card-icon">👥</div>
+                <h3>Manage Team</h3>
+                <p>
+                    Add or update faculty coordinators
+                    and campus organizers.
+                </p>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-icon">📢</div>
+                <h3>Announcements</h3>
+                <p>
+                    Publish important announcements
+                    and community updates.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="dashboard-footer">
+        © 2026 GDGC ITM | Admin Dashboard
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase-config.js"></script>
+    <script src="js/admin-dashboard.js"></script>
+
+</body>
+</html>

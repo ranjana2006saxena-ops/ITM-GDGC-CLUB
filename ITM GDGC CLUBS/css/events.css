@@ -1,0 +1,1014 @@
+
+/* ==========================
+   GDGC EVENTS PAGE
+========================== */
+
+.events-page {
+    background: #ffffff;
+    color: #151515;
+    overflow: hidden;
+    padding-bottom: 80px;
+}
+
+/* PAGE HEADING */
+
+.events-heading {
+    min-height: 300px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.events-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+.events-title h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 900;
+    margin: 0;
+}
+
+.events-title > span {
+    font-size: 110px;
+    color: #ffdf8b;
+    -webkit-text-stroke: 2px #151515;
+    line-height: 1;
+}
+
+.events-heading > p {
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-top: 25px;
+}
+
+.events-star {
+    position: absolute;
+    font-size: 95px;
+    color: #151515;
+}
+
+.star-one {
+    left: 12%;
+    top: 55px;
+}
+
+.star-two {
+    right: 12%;
+    bottom: 35px;
+}
+
+/* INTRODUCTION */
+
+.events-intro {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px 25px 70px;
+    text-align: center;
+}
+
+.section-label {
+    color: #4285f4;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.events-intro h2 {
+    font-size: clamp(35px, 5vw, 57px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.events-intro h2 span {
+    display: block;
+    color: #ea4335;
+}
+
+.events-intro p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555555;
+}
+
+/* EVENT CATEGORIES */
+
+.event-categories {
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 7%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.event-card {
+    min-height: 330px;
+    padding: 30px;
+    border: 2px solid #151515;
+    border-radius: 20px;
+    box-shadow: 7px 7px 0 #151515;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-8px) rotate(-1deg);
+    box-shadow: 10px 12px 0 #151515;
+}
+
+.event-workshop {
+    background: #fff1c2;
+    border-top: 10px solid #fbbc04;
+}
+
+.event-hackathon {
+    background: #e3edff;
+    border-top: 10px solid #4285f4;
+}
+
+.event-tech {
+    background: #ffe3e1;
+    border-top: 10px solid #ea4335;
+}
+
+.event-community {
+    background: #e0f4e7;
+    border-top: 10px solid #34a853;
+}
+
+.event-number {
+    position: absolute;
+    right: 25px;
+    top: 25px;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.event-icon {
+    width: 75px;
+    height: 75px;
+    background: #ffffff;
+    border: 2px solid #151515;
+    border-radius: 18px;
+    box-shadow: 4px 4px 0 #151515;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.event-card h3 {
+    font-size: 25px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.event-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #333333;
+    max-width: 450px;
+}
+
+.event-tag {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #151515;
+    padding-bottom: 5px;
+}
+
+/* UPCOMING EVENTS */
+
+.upcoming-events {
+    max-width: 1200px;
+    margin: 120px auto 0;
+    padding: 0 7%;
+}
+
+.upcoming-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.upcoming-heading h2 {
+    font-size: clamp(40px, 5vw, 60px);
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+.upcoming-heading h2 span {
+    color: #4285f4;
+}
+
+.upcoming-heading p {
+    max-width: 600px;
+    margin: auto;
+    color: #555555;
+    line-height: 1.8;
+}
+
+.upcoming-card {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 45px;
+    background: #f0e7ff;
+    border: 2px solid #151515;
+    border-radius: 22px;
+    box-shadow: 8px 8px 0 #151515;
+}
+
+.upcoming-symbol {
+    width: 130px;
+    height: 130px;
+    min-width: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border: 2px solid #151515;
+    border-radius: 25px;
+    box-shadow: 5px 5px 0 #151515;
+    font-size: 85px;
+}
+
+.upcoming-label {
+    display: inline-block;
+    background: #151515;
+    color: #ffffff;
+    padding: 8px 13px;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    border-radius: 20px;
+}
+
+.upcoming-content h3 {
+    font-size: clamp(25px, 3vw, 35px);
+    font-weight: 900;
+    margin: 18px 0 12px;
+}
+
+.upcoming-content p {
+    color: #444444;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.upcoming-content a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 22px;
+    background: #4285f4;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 900;
+    border: 2px solid #151515;
+    border-radius: 30px;
+    box-shadow: 4px 4px 0 #151515;
+    transition: 0.3s;
+}
+
+.upcoming-content a:hover {
+    transform: translateY(-4px);
+    background: #151515;
+}
+
+/* BOTTOM CTA */
+
+.events-bottom {
+    max-width: 1200px;
+    margin: 120px auto 20px;
+    padding: 70px 8%;
+    background: #fff0c2;
+    border: 3px solid #151515;
+    border-radius: 25px;
+    box-shadow: 9px 9px 0 #151515;
+    text-align: center;
+}
+
+.events-bottom h2 {
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.events-bottom h2 span {
+    display: block;
+    color: #4285f4;
+}
+
+.events-bottom p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.events-bottom a {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 15px 27px;
+    background: #151515;
+    color: #ffffff;
+    text-decoration: none;
+    border: 2px solid #151515;
+    border-radius: 35px;
+    font-weight: 900;
+    transition: 0.3s;
+}
+
+.events-bottom a:hover {
+    background: #4285f4;
+    border-color: #4285f4;
+    transform: translateY(-4px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+
+    .event-categories {
+        grid-template-columns: 1fr;
+    }
+
+    .upcoming-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px;
+    }
+
+    .events-bottom {
+        margin-left: 6%;
+        margin-right: 6%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .events-heading {
+        min-height: 220px;
+    }
+
+    .events-title {
+        gap: 12px;
+    }
+
+    .events-title h1 {
+        font-size: 30px;
+    }
+
+    .events-title > span {
+        font-size: 65px;
+    }
+
+    .events-star {
+        font-size: 40px;
+    }
+
+    .star-one {
+        left: 5%;
+        top: 15px;
+    }
+
+    .star-two {
+        right: 5%;
+        bottom: 15px;
+    }
+
+    .events-heading > p {
+        font-size: 9px;
+        letter-spacing: 1px;
+        padding: 0 15px;
+    }
+
+    .event-card {
+        min-height: 300px;
+    }
+
+    .upcoming-symbol {
+        width: 100px;
+        height: 100px;
+        min-width: 100px;
+        font-size: 65px;
+    }
+
+    .upcoming-events {
+        margin-top: 85px;
+    }
+
+    .events-bottom {
+        margin-top: 85px;
+        padding: 45px 7%;
+    }
+}
+
+/* ==========================
+   DEVFEST 2026 FEATURED EVENT
+========================== */
+
+.devfest-section {
+    max-width: 1250px;
+    margin: 110px auto;
+    padding: 0 6%;
+}
+
+/* HEADING */
+
+.devfest-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.devfest-heading h2 {
+    font-size: clamp(38px, 5vw, 60px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin: 18px 0;
+}
+
+.devfest-heading h2 span {
+    display: block;
+    color: #4285f4;
+}
+
+.devfest-heading > p {
+    font-size: 19px;
+    font-weight: 700;
+    color: #555;
+}
+
+/* MAIN FEATURE CARD */
+
+.devfest-feature {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 40px;
+    padding: 30px;
+    background: #f4f7ff;
+    border: 2px solid #151515;
+    border-radius: 25px;
+    box-shadow: 9px 9px 0 #151515;
+}
+
+/* POSTER */
+
+.devfest-poster {
+    position: relative;
+}
+
+.devfest-poster img {
+    width: 100%;
+    height: 100%;
+    max-height: 600px;
+    object-fit: contain;
+    background: #fff;
+    border: 2px solid #151515;
+    border-radius: 15px;
+    display: block;
+}
+
+.devfest-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #34a853;
+    color: white;
+    padding: 10px 15px;
+    border: 2px solid #151515;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+/* EVENT DETAILS */
+
+.devfest-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.devfest-organizer {
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #4285f4;
+}
+
+.devfest-details h3 {
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin: 15px 0;
+}
+
+.devfest-description {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* DATE TIME LOCATION */
+
+.devfest-info {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.devfest-info div {
+    padding: 14px;
+    background: #fff;
+    border: 1.5px solid #151515;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.devfest-info span {
+    font-size: 10px;
+    font-weight: 900;
+    color: #4285f4;
+    letter-spacing: 1px;
+}
+
+.devfest-info strong {
+    font-size: 13px;
+    text-align: right;
+}
+
+/* HIGHLIGHTS */
+
+.devfest-details h4 {
+    font-size: 13px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.devfest-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.devfest-highlights span {
+    background: #fff;
+    border: 1.5px solid #151515;
+    border-radius: 30px;
+    padding: 10px 13px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.devfest-note {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #555;
+    margin-top: 20px;
+}
+
+/* REGISTER BUTTON */
+
+.devfest-register {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: 15px;
+    padding: 15px 25px;
+    background: #4285f4;
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 900;
+    border: 2px solid #151515;
+    border-radius: 35px;
+    box-shadow: 4px 4px 0 #151515;
+    transition: 0.3s;
+}
+
+.devfest-register:hover {
+    background: #151515;
+    transform: translateY(-4px);
+}
+
+/* POSTER GALLERY */
+
+.devfest-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 55px;
+}
+
+.devfest-gallery > div {
+    background: #fff;
+    padding: 15px;
+    border: 2px solid #151515;
+    border-radius: 18px;
+    box-shadow: 6px 6px 0 #151515;
+    text-align: center;
+}
+
+.devfest-gallery img {
+    width: 100%;
+    height: auto;
+    max-height: 650px;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+}
+
+.devfest-gallery p {
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin: 15px 0 5px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .devfest-feature {
+        grid-template-columns: 1fr;
+    }
+
+    .devfest-poster img {
+        max-height: 650px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .devfest-section {
+        margin: 75px auto;
+        padding: 0 6%;
+    }
+
+    .devfest-feature {
+        padding: 15px;
+        gap: 25px;
+    }
+
+    .devfest-info div {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .devfest-info strong {
+        text-align: left;
+    }
+
+    .devfest-gallery {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .devfest-heading > p {
+        font-size: 15px;
+    }
+
+    .devfest-register {
+        align-self: stretch;
+        text-align: center;
+    }
+}
+
+/* =====================================
+   GDGC FOOTER - FINAL DESIGN
+===================================== */
+
+.gdgc-footer {
+    width: 100%;
+    background: #111111 !important;
+    color: #ffffff !important;
+    padding: 65px 8% 25px !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.gdgc-footer * {
+    box-sizing: border-box;
+}
+
+.footer-main {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    display: grid !important;
+    grid-template-columns: 1.5fr 1.1fr 0.8fr;
+    align-items: start;
+    gap: 55px;
+    padding-bottom: 48px;
+}
+
+/* BRAND */
+
+.footer-brand {
+    display: flex !important;
+    align-items: center;
+    gap: 22px;
+}
+
+.gdgc-footer .footer-brand img {
+    width: 120px !important;
+    height: 120px !important;
+    min-width: 120px;
+    max-width: 120px !important;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 8px;
+    display: block;
+}
+
+.footer-brand-info h2 {
+    font-size: 34px !important;
+    line-height: 1.2;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 12px;
+}
+
+.footer-brand-info h2 span {
+    color: #4285F4;
+}
+
+.footer-brand-info p {
+    font-size: 15px !important;
+    color: #eeeeee;
+    margin: 0 0 14px;
+}
+
+.footer-dots {
+    display: flex;
+    gap: 9px;
+}
+
+.footer-dots span {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    display: block;
+}
+
+.footer-dots span:nth-child(1) { background: #4285F4; }
+.footer-dots span:nth-child(2) { background: #EA4335; }
+.footer-dots span:nth-child(3) { background: #FBBC05; }
+.footer-dots span:nth-child(4) { background: #34A853; }
+
+/* CENTRE MESSAGE */
+
+.footer-message h3 {
+    color: #ffffff;
+    font-size: 27px !important;
+    line-height: 1.4;
+    margin: 5px 0 13px;
+    font-weight: 750;
+}
+
+.footer-message p {
+    color: #cccccc;
+    font-size: 15px !important;
+    margin: 0;
+}
+
+/* SOCIAL */
+
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding-top: 12px;
+}
+
+.footer-social span,
+.footer-navigation > span {
+    color: #FBBC05;
+    font-size: 14px !important;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.footer-social a {
+    color: #ffffff !important;
+    font-size: 19px !important;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-social a:hover {
+    color: #FBBC05 !important;
+}
+
+/* NAVIGATION */
+
+.footer-navigation {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 30px 0;
+    border-top: 1px solid #414141;
+    border-bottom: 1px solid #414141;
+}
+
+.footer-navigation nav {
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 20px;
+}
+
+.footer-navigation nav a {
+    color: #eeeeee !important;
+    text-decoration: none;
+    font-size: 16px !important;
+    transition: color 0.3s ease;
+}
+
+.footer-navigation nav a:hover {
+    color: #FBBC05 !important;
+}
+
+/* COPYRIGHT */
+
+.footer-bottom {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding-top: 27px;
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-bottom p,
+.footer-bottom span {
+    color: #cccccc !important;
+    font-size: 13px !important;
+    margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-social {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+    .gdgc-footer {
+        padding: 40px 22px 22px !important;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-bottom: 35px;
+    }
+
+    .gdgc-footer .footer-brand img {
+        width: 85px !important;
+        height: 85px !important;
+        min-width: 85px;
+        max-width: 85px !important;
+    }
+
+    .footer-brand-info h2 {
+        font-size: 27px !important;
+    }
+
+    .footer-message h3 {
+        font-size: 23px !important;
+    }
+
+    .footer-navigation nav {
+        gap: 17px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+}
+
+/* ================================
+   DYNAMIC PUBLIC EVENTS
+================================ */
+
+.public-events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 28px;
+    margin-top: 45px;
+}
+
+.public-event-card {
+    background: #ffffff;
+    border: 2px solid #202124;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 6px 6px 0 #202124;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.public-event-card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0 #4285f4;
+}
+
+.public-event-poster {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.public-event-content {
+    padding: 24px;
+}
+
+.public-event-status {
+    display: inline-block;
+    background: #fbbc04;
+    color: #202124;
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.public-event-content h3 {
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    color: #202124;
+}
+
+.public-event-content > p {
+    color: #5f6368;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.public-event-details {
+    border-top: 1px solid #dadce0;
+    padding-top: 14px;
+}
+
+.public-event-details p {
+    color: #3c4043;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    .public-events-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .public-event-poster {
+        height: 190px;
+    }
+
+    .public-event-content {
+        padding: 19px;
+    }
+}

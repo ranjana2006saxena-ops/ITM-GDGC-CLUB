@@ -1,0 +1,546 @@
+
+/* ==========================
+   GDGC TEAM PAGE
+========================== */
+
+.team-page {
+    background: #ffffff;
+    color: #151515;
+    overflow: hidden;
+    padding-bottom: 80px;
+}
+
+/* TEAM HEADING */
+
+.team-heading {
+    min-height: 300px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.team-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.team-title h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 900;
+    margin: 0;
+}
+
+.team-title > span {
+    font-size: 110px;
+    color: #ffdf8b;
+    -webkit-text-stroke: 2px #151515;
+    line-height: 1;
+}
+
+.team-heading > p {
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-top: 25px;
+}
+
+.team-star {
+    position: absolute;
+    font-size: 90px;
+    color: #151515;
+}
+
+.team-star-one {
+    left: 12%;
+    top: 55px;
+}
+
+.team-star-two {
+    right: 12%;
+    bottom: 35px;
+}
+
+/* INTRODUCTION */
+
+.team-intro {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px 25px 80px;
+    text-align: center;
+}
+
+.section-label {
+    color: #4285f4;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.team-intro h2 {
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.team-intro h2 span {
+    display: block;
+    color: #ea4335;
+}
+
+.team-intro p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* FACULTY COORDINATOR */
+
+.faculty-section {
+    max-width: 1000px;
+    margin: 0 auto 110px;
+    padding: 0 7%;
+    text-align: center;
+}
+
+.faculty-section h2,
+.organizers-heading h2 {
+    font-size: clamp(35px, 4vw, 48px);
+    font-weight: 900;
+    margin: 18px 0 40px;
+}
+
+.faculty-section h2 span {
+    color: #4285f4;
+}
+
+.faculty-card {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+    background: #fff1c2;
+    border: 2px solid #151515;
+    border-radius: 22px;
+    box-shadow: 8px 8px 0 #151515;
+    text-align: left;
+}
+
+.faculty-photo {
+    width: 190px;
+    height: 210px;
+    min-width: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border: 2px solid #151515;
+    border-radius: 15px;
+    box-shadow: 5px 5px 0 #151515;
+    font-size: 55px;
+    font-weight: 900;
+    color: #4285f4;
+}
+
+.role-label {
+    display: inline-block;
+    color: #4285f4;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.faculty-info h3 {
+    font-size: 26px;
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+.faculty-info p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* CAMPUS ORGANIZERS */
+
+.organizers-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 7%;
+}
+
+.organizers-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.organizers-heading h2 span {
+    color: #34a853;
+}
+
+.organizers-heading p {
+    max-width: 600px;
+    margin: auto;
+    color: #555;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.organizer-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.organizer-card {
+    padding: 25px;
+    border: 2px solid #151515;
+    border-radius: 20px;
+    box-shadow: 7px 7px 0 #151515;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.organizer-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 10px 12px 0 #151515;
+}
+
+.organizer-one {
+    background: #e3edff;
+}
+
+.organizer-two {
+    background: #ffe3e1;
+}
+
+.organizer-photo {
+    width: 100%;
+    height: 240px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border: 2px solid #151515;
+    border-radius: 15px;
+    box-shadow: 4px 4px 0 #151515;
+    font-size: 65px;
+    font-weight: 900;
+    color: #151515;
+}
+
+.organizer-one .organizer-photo span {
+    color: #4285f4;
+}
+
+.organizer-two .organizer-photo span {
+    color: #ea4335;
+}
+
+.organizer-card h3 {
+    font-size: 25px;
+    font-weight: 900;
+    margin: 13px 0;
+}
+
+.organizer-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* BOTTOM CTA */
+
+.team-bottom {
+    max-width: 1100px;
+    margin: 120px auto 20px;
+    padding: 70px 8%;
+    background: #e0f4e7;
+    border: 3px solid #151515;
+    border-radius: 25px;
+    box-shadow: 9px 9px 0 #151515;
+    text-align: center;
+}
+
+.team-bottom h2 {
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.team-bottom h2 span {
+    display: block;
+    color: #34a853;
+}
+
+.team-bottom p {
+    max-width: 600px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.team-bottom a {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 15px 27px;
+    background: #151515;
+    color: #ffffff;
+    text-decoration: none;
+    border: 2px solid #151515;
+    border-radius: 35px;
+    font-weight: 900;
+    transition: 0.3s;
+}
+
+.team-bottom a:hover {
+    background: #34a853;
+    border-color: #34a853;
+    transform: translateY(-4px);
+}
+
+/* FOOTER */
+
+.gdgc-footer {
+    background: #151515;
+    color: #ffffff;
+    padding: 55px 8% 20px;
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 0.7fr;
+    gap: 35px;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.footer-brand img {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+    background: #ffffff;
+    padding: 8px;
+    border-radius: 15px;
+}
+
+.footer-brand-info h2 {
+    font-size: 26px;
+    font-weight: 900;
+    margin: 0;
+}
+
+.footer-brand-info h2 span {
+    color: #4285f4;
+}
+
+.footer-brand-info p {
+    font-size: 12px;
+    color: #cccccc;
+    margin-top: 8px;
+}
+
+.footer-dots {
+    display: flex;
+    gap: 7px;
+    margin-top: 12px;
+}
+
+.footer-dots span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.footer-dots span:nth-child(1) {
+    background: #4285f4;
+}
+
+.footer-dots span:nth-child(2) {
+    background: #ea4335;
+}
+
+.footer-dots span:nth-child(3) {
+    background: #fbbc04;
+}
+
+.footer-dots span:nth-child(4) {
+    background: #34a853;
+}
+
+.footer-message h3 {
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.footer-message p {
+    font-size: 12px;
+    color: #bbbbbb;
+    margin-top: 10px;
+}
+
+.footer-social span,
+.footer-navigation > span {
+    display: block;
+    color: #fbbc04;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.footer-social a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.footer-navigation {
+    padding: 25px 0;
+    border-top: 1px solid #444;
+    border-bottom: 1px solid #444;
+}
+
+.footer-navigation nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.footer-navigation nav a {
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-navigation nav a:hover {
+    color: #fbbc04;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 22px;
+    font-size: 11px;
+    color: #bbbbbb;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-social {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .team-heading {
+        min-height: 230px;
+    }
+
+    .team-title {
+        gap: 12px;
+    }
+
+    .team-title h1 {
+        font-size: 31px;
+    }
+
+    .team-title > span {
+        font-size: 65px;
+    }
+
+    .team-star {
+        font-size: 42px;
+    }
+
+    .team-star-one {
+        left: 5%;
+        top: 15px;
+    }
+
+    .team-star-two {
+        right: 5%;
+        bottom: 15px;
+    }
+
+    .team-heading > p {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .faculty-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .faculty-photo {
+        width: 100%;
+        max-width: 240px;
+        min-width: 0;
+        height: 220px;
+    }
+
+    .organizer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .organizer-photo {
+        height: 220px;
+    }
+
+    .team-bottom {
+        margin: 85px 6% 20px;
+        padding: 45px 7%;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-social {
+        grid-column: auto;
+    }
+
+    .footer-brand img {
+        width: 78px;
+        height: 78px;
+    }
+
+    .footer-navigation nav {
+        gap: 15px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+}

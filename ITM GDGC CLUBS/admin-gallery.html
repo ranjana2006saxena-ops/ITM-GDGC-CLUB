@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Gallery | GDGC ITM</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f8f9fa;
+            color: #202124;
+        }
+
+        header {
+            background: white;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #dadce0;
+        }
+
+        header img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: #4285f4;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #5f6368;
+            margin-bottom: 30px;
+        }
+
+        .gallery-form {
+            background: white;
+            padding: 30px;
+            border: 2px solid #202124;
+            border-radius: 15px;
+            box-shadow: 6px 6px 0 #202124;
+            margin-bottom: 45px;
+        }
+
+        .gallery-form h2 {
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #dadce0;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        button {
+            padding: 13px 22px;
+            border: none;
+            border-radius: 7px;
+            background: #4285f4;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.88;
+        }
+
+        .cancel-btn {
+            background: #5f6368;
+            margin-left: 8px;
+        }
+
+        .delete-btn {
+            background: #ea4335;
+        }
+
+        .edit-btn {
+            background: #fbbc04;
+            color: #202124;
+            margin-right: 8px;
+        }
+
+        #form-message {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .gallery-card {
+            background: white;
+            border: 2px solid #202124;
+            border-radius: 13px;
+            overflow: hidden;
+            box-shadow: 5px 5px 0 #202124;
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            background: #eee;
+        }
+
+        .gallery-card-content {
+            padding: 18px;
+        }
+
+        .gallery-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .gallery-card p {
+            color: #5f6368;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        .gallery-actions {
+            margin-top: 16px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                padding: 15px 20px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+
+            .gallery-form {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="images/gdgc-logo.png" alt="GDGC ITM Logo">
+    <a href="admin-dashboard.html" class="back-link">
+        ← Back to Dashboard
+    </a>
+</header>
+
+<main class="container">
+
+    <h1>Manage Gallery</h1>
+    <p class="subtitle">
+        Add, edit and manage GDGC ITM gallery images.
+    </p>
+
+    <section class="gallery-form">
+
+        <h2 id="form-heading">Add New Gallery Image</h2>
+
+        <form id="gallery-form">
+
+            <div class="form-group">
+                <label for="gallery-title">Image Title</label>
+                <input type="text" id="gallery-title"
+                    placeholder="Enter image title" required>
+            </div>
+
+         <div class="form-group">
+    <label for="gallery-image-file">Upload Gallery Image</label>
+    <input
+        type="file"
+        id="gallery-image-file"
+        accept="image/png, image/jpeg, image/webp"
+    >
+    <small id="current-image-message">
+        Select an image from your computer.
+    </small>
+</div>
+
+<div class="form-group">
+    <img
+        id="image-preview"
+        src=""
+        alt="Image preview"
+        style="display:none; width:200px; max-height:160px; object-fit:cover; border-radius:10px;"
+    >
+</div>
+
+            <div class="form-group">
+                <label for="gallery-caption">Caption</label>
+                <textarea id="gallery-caption"
+                    placeholder="Write a short image caption"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="gallery-event-name">Event Name</label>
+                <input type="text" id="gallery-event-name"
+                    placeholder="Example: DevFest 2026">
+            </div>
+
+            <div class="form-group">
+                <label for="gallery-sort-order">Display Order</label>
+                <input type="number" id="gallery-sort-order"
+                    value="0" min="0">
+            </div>
+
+            <button type="submit" id="save-gallery-btn">
+                Add Image
+            </button>
+
+            <button type="button" id="cancel-edit-btn"
+                class="cancel-btn" style="display:none;">
+                Cancel Edit
+            </button>
+
+            <p id="form-message"></p>
+
+        </form>
+
+    </section>
+
+    <section>
+        <h2 style="margin-bottom:25px;">Gallery Images</h2>
+
+        <div id="gallery-list" class="gallery-grid">
+            <p>Loading gallery images...</p>
+        </div>
+    </section>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/admin-gallery.js"></script>
+
+</body>
+</html>

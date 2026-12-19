@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Events | GDGC ITM</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f7f8fc;
+            color: #202124;
+        }
+
+        header {
+            background: white;
+            padding: 18px 6%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 2px solid #202124;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        .brand img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+        }
+
+        .back-btn {
+            text-decoration: none;
+            background: #202124;
+            color: white;
+            padding: 11px 18px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .heading {
+            margin-bottom: 30px;
+        }
+
+        .heading h1 {
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        .heading p {
+            color: #666;
+        }
+
+        .form-card, .events-card {
+            background: white;
+            padding: 28px;
+            border: 2px solid #202124;
+            border-radius: 12px;
+            box-shadow: 6px 6px 0 #202124;
+            margin-bottom: 35px;
+        }
+
+        .form-card h2, .events-card h2 {
+            margin-bottom: 22px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .full-width {
+            grid-column: 1 / -1;
+        }
+
+        label {
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            border-color: #4285f4;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 110px;
+        }
+
+        .form-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 22px;
+        }
+
+        button {
+            border: none;
+            cursor: pointer;
+            padding: 13px 22px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .save-btn {
+            background: #4285f4;
+            color: white;
+        }
+
+        .cancel-btn {
+            background: #eee;
+            color: #202124;
+        }
+
+        #form-message {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .event-item {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 18px;
+            margin-bottom: 15px;
+        }
+
+        .event-item h3 {
+            margin-bottom: 8px;
+        }
+
+        .event-item p {
+            color: #666;
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        .event-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .edit-btn {
+            background: #fbbc04;
+            color: #202124;
+        }
+
+        .delete-btn {
+            background: #ea4335;
+            color: white;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                padding: 15px 5%;
+            }
+
+            .brand {
+                font-size: 16px;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .full-width {
+                grid-column: auto;
+            }
+
+            .heading h1 {
+                font-size: 27px;
+            }
+
+            .form-card, .events-card {
+                padding: 20px;
+            }
+        }
+
+.events-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.events-header h2 {
+    margin-bottom: 8px;
+}
+
+.events-header p {
+    color: #666;
+    font-size: 14px;
+}
+
+#event-count {
+    background: #fbbc04;
+    color: #202124;
+    padding: 9px 15px;
+    border: 2px solid #202124;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.event-item {
+    border: 2px solid #202124;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: 3px 3px 0 #202124;
+    transition: transform 0.2s ease;
+}
+
+.event-item:hover {
+    transform: translateY(-3px);
+}
+
+.event-item h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.event-item p {
+    color: #555;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.event-actions button {
+    min-width: 95px;
+}
+
+@media (max-width: 650px) {
+    .events-header {
+        align-items: flex-start;
+    }
+
+    .event-actions {
+        flex-wrap: wrap;
+    }
+
+    .event-actions button {
+        flex: 1;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <img src="images/gdgc-logo.png" alt="GDGC Logo">
+            <span>GDGC ITM Admin</span>
+        </div>
+
+        <a href="admin-dashboard.html" class="back-btn">
+            ← Dashboard
+        </a>
+    </header>
+
+    <main>
+
+        <section class="heading">
+            <h1>Manage Events</h1>
+            <p>Add, update and manage events displayed on the GDGC ITM website.</p>
+        </section>
+
+        <section class="form-card">
+            <h2 id="form-heading">Add New Event</h2>
+
+            <form id="event-form">
+
+                <div class="form-grid">
+
+                    <div class="field full-width">
+                        <label for="event-title">Event Title *</label>
+                        <input type="text" id="event-title"
+                               placeholder="Enter event title" required>
+                    </div>
+
+                    <div class="field full-width">
+                        <label for="event-description">Description</label>
+                        <textarea id="event-description"
+                                  placeholder="Write event details..."></textarea>
+                    </div>
+
+                    <div class="field">
+                        <label for="event-date">Event Date</label>
+                        <input type="date" id="event-date">
+                    </div>
+
+                    <div class="field">
+                        <label for="event-time">Event Time</label>
+                        <input type="text" id="event-time"
+                               placeholder="Example: 10:00 AM">
+                    </div>
+
+                    <div class="field full-width">
+                        <label for="event-location">Location</label>
+                        <input type="text" id="event-location"
+                               placeholder="Enter event location">
+                    </div>
+
+                    <div class="field full-width">
+                        <label for="event-poster">Poster Image URL</label>
+                        <input type="url" id="event-poster"
+                               placeholder="Poster URL (we will add image uploads later)">
+                    </div>
+
+                    <div class="field">
+                        <label for="event-status">Event Status</label>
+                        <select id="event-status">
+                            <option value="upcoming">Upcoming</option>
+                            <option value="completed">Completed</option>
+                            <option value="cancelled">Cancelled</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="save-btn" id="save-event-btn">
+                        Save Event
+                    </button>
+
+                    <button type="button" class="cancel-btn" id="cancel-edit-btn"
+                            style="display:none;">
+                        Cancel Edit
+                    </button>
+                </div>
+
+                <p id="form-message"></p>
+
+            </form>
+        </section>
+
+        <section class="events-card">
+    <div class="events-header">
+        <div>
+            <h2>All Events</h2>
+            <p>View, edit or delete your published and upcoming events.</p>
+        </div>
+
+        <span id="event-count">0 Events</span>
+    </div>
+
+            <div id="events-list">
+                <p>Events will appear here after connecting Supabase.</p>
+            </div>
+        </section>
+
+    </main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/admin-events.js"></script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+
+/* =====================================
+   GDGC ITM — INTRO ANIMATION
+===================================== */
+
+#gdgc-intro {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    animation: intro-exit 0.8s ease 7.2s forwards;
+}
+
+.intro-content {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    animation: intro-zoom 1.2s ease forwards;
+}
+
+.intro-logo {
+    width: 125px;
+    height: 125px;
+    object-fit: contain;
+    animation: logo-reveal 1.5s ease both;
+}
+
+.intro-title {
+    font-size: clamp(38px, 7vw, 65px);
+    font-weight: 900;
+    letter-spacing: -3px;
+    margin-top: 20px;
+    color: #202124;
+    animation: text-reveal 1s ease 1.5s both;
+}
+
+.intro-title span:nth-child(1) {
+    color: #4285F4;
+}
+
+.intro-title span:nth-child(2) {
+    color: #EA4335;
+}
+
+.intro-title span:nth-child(3) {
+    color: #FBBC05;
+}
+
+.intro-title span:nth-child(4) {
+    color: #34A853;
+}
+
+.intro-tagline {
+    margin-top: 15px;
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #5f6368;
+    animation: text-reveal 1s ease 2.3s both;
+}
+
+.intro-line {
+    width: 0;
+    height: 4px;
+    margin: 25px auto 0;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg,
+        #4285F4,
+        #EA4335,
+        #FBBC05,
+        #34A853
+    );
+    animation: line-expand 1.5s ease 3s forwards;
+}
+
+/* Floating geometric shapes */
+
+.intro-shape {
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    animation: float-shape 4s ease-in-out infinite;
+}
+
+.shape-blue {
+    background: #4285F4;
+    top: 20%;
+    left: 18%;
+    border-radius: 50%;
+}
+
+.shape-red {
+    background: #EA4335;
+    bottom: 22%;
+    right: 18%;
+    transform: rotate(45deg);
+}
+
+.shape-yellow {
+    background: #FBBC05;
+    top: 25%;
+    right: 20%;
+    border-radius: 50%;
+}
+
+.shape-green {
+    background: #34A853;
+    bottom: 20%;
+    left: 20%;
+    border-radius: 5px;
+    transform: rotate(25deg);
+}
+
+/* Animations */
+
+@keyframes logo-reveal {
+    from {
+        opacity: 0;
+        transform: scale(0.3) rotate(-30deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+@keyframes text-reveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes line-expand {
+    to {
+        width: 220px;
+    }
+}
+
+@keyframes float-shape {
+    0%, 100% {
+        translate: 0 0;
+    }
+    50% {
+        translate: 0 -30px;
+    }
+}
+
+@keyframes intro-zoom {
+    from {
+        transform: scale(0.9);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+@keyframes intro-exit {
+    to {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .intro-logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .intro-tagline {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .intro-shape {
+        width: 23px;
+        height: 23px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #gdgc-intro {
+        animation-duration: 0.2s;
+        animation-delay: 2s;
+    }
+}
